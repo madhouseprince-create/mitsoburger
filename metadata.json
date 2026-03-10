@@ -1,0 +1,5 @@
+{
+  "name": "Einstein Bet - Pro Analyst",
+  "description": "Advanced football and basketball betting analysis powered by AI Einstein. Real-time reports, lineups, and GOAT picks.",
+  "requestFramePermissions": ["geolocation"]
+}
